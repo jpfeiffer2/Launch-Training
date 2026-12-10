@@ -354,6 +354,34 @@
         </div>
       </section>
 
+      <section class="program-section supplemental-section" id="owner-manager-training" aria-labelledby="owner-manager-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Leadership Development</p>
+            <h2 id="owner-manager-heading">Owner/Manager Training</h2>
+          </div>
+          <p class="section-note">Marketing, operational execution, and leadership training for park owners and managers.</p>
+        </div>
+
+        <div class="program-grid supplemental-grid">
+          <a class="program-card program-card--active" href="q1-2027-marketing-kit/" aria-label="Open password-protected Q1 2027 Marketing Kit Training">
+            <div class="card-media">
+              <img src="q1-2027-marketing-kit/assets/scene-art-15.webp" alt="Launch managers planning the quarterly marketing campaign">
+              <span class="status status--testing">Password Required</span>
+            </div>
+            <div class="card-content">
+              <p class="card-kicker">Quarterly Marketing &amp; Execution</p>
+              <h3>Q1 2027 Marketing Kit</h3>
+              <p>Winter Pass, Loyalty App, holiday bouncebacks, school break promotions, birthdays, playoffs and seasonal Bar Hops offers.</p>
+              <div class="card-footer">
+                <span>Q1 2027</span>
+                <span class="card-action">Open Training <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
       <section class="process-section" aria-labelledby="process-title">
         <div class="process-inner">
           <div class="process-heading">
@@ -479,7 +507,8 @@
           "/cashier/",
           "/court-monitor/",
           "/party-host/",
-          "/krave/"
+          "/krave/",
+          "/q1-2027-marketing-kit/"
         ];
 
         for (var i = 0; i < moduleMarkers.length; i += 1) {
@@ -508,6 +537,7 @@
           requestedPath.indexOf("/court-monitor/") === 0 ||
           requestedPath.indexOf("/party-host/") === 0 ||
           requestedPath.indexOf("/krave/") === 0 ||
+          requestedPath.indexOf("/q1-2027-marketing-kit/") === 0 ||
           requestedPath === portalBasePath
         ) {
           return requestedPath;
@@ -532,7 +562,7 @@
       }
 
       function clearUnlockTime() {
-        try { window.localStorage.removeItem(STORAGE_KEY); }
+        try { window.localStorage.removeItem(STORAGE_KEY); window.localStorage.removeItem("launchQ1MarketingUnlockedUntil"); }
         catch (error) { }
       }
 
