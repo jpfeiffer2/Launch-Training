@@ -262,3 +262,37 @@ body{background:#0b140e;color:var(--paper)}
  .giving-steps{gap:5px}
  .giving-steps .new-card{padding:7px 9px}
 }
+
+/* Easterseals affiliate photography — photos illustrate Easterseals programs,
+   not the accessibility or facilities of Launch. The POS scenes stay neutral. */
+.canvas[data-current="1"]{--giving-photo:url(easterseals-family-photo.webp)}
+.canvas[data-current="1"][data-beat="1"]{--giving-photo:url(easterseals-learning-photo.webp)}
+.canvas[data-current="1"][data-beat="2"]{--giving-photo:url(easterseals-therapy-photo.webp)}
+.canvas[data-current="1"][data-beat="3"]{--giving-photo:url(easterseals-employment-photo.webp)}
+.canvas[data-current="1"]:is([data-beat="0"],[data-beat="1"],[data-beat="2"],[data-beat="3"],[data-beat="8"],[data-beat="9"]):before{
+ background:linear-gradient(90deg,#0e2017 0%,#102419f8 34%,#132c20db 50%,#132c206b 65%,#132c2020 100%),var(--giving-photo) right center/auto 100% no-repeat,#102419;
+}
+.canvas[data-current="1"]:is([data-beat="4"],[data-beat="5"],[data-beat="6"],[data-beat="7"]):before{
+ background:radial-gradient(ellipse at top right,#395b38 0%,#172f20 45%,#0c1c14 100%);
+}
+.canvas[data-current="1"] .giving-scene .new-card{background:#112a1ef0}
+.canvas[data-current="1"] .giving-hero{background:#18402ae8}
+.giving-photo-credit{position:absolute;right:12px;bottom:12px;max-width:92%;margin:0;padding:5px 8px;background:#102419e8;color:#e3efdc;border-radius:5px;font-size:10px;font-weight:600;z-index:3;text-align:right;line-height:1.25}
+@media(min-width:901px){
+ .giving-scene:is([data-scene="0"],[data-scene="1"],[data-scene="3"],[data-scene="9"]) .giving-hero,
+ .giving-scene:is([data-scene="0"],[data-scene="1"],[data-scene="3"],[data-scene="9"]) .giving-metrics,
+ .giving-scene:is([data-scene="0"],[data-scene="1"],[data-scene="3"],[data-scene="9"]) .giving-services{width:min(100%,690px)}
+ .giving-scene[data-scene="2"] .giving-services{width:min(100%,790px)}
+}
+@media(max-width:600px){
+ .canvas[data-current="1"]:is([data-beat="0"],[data-beat="1"],[data-beat="2"],[data-beat="3"],[data-beat="8"],[data-beat="9"]):before{
+  background:linear-gradient(180deg,#102419ad 0%,#102419e6 39%,#102419f5 100%),var(--giving-photo) center top/100% auto no-repeat,#102419;
+ }
+ .giving-photo-credit{position:static;align-self:flex-end;margin-top:10px}
+}
+@media(min-width:901px){
+ .giving-scene[data-scene="3"] h2{max-width:690px}
+ .canvas[data-current="1"][data-beat="3"]:before{
+  background:linear-gradient(90deg,#102419 0%,#102419 58%,#102419a0 66%,#132c2020 100%),var(--giving-photo) right center/auto 100% no-repeat,#102419;
+ }
+}
