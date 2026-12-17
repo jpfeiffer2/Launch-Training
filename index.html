@@ -293,6 +293,18 @@
               </div>
             </div>
           </a>
+          <a class="program-card program-card--active" href="bar-hops/" aria-label="Open password-protected Bar Hops Bartender Training">
+            <div class="card-media">
+              <img src="bar-hops/assets/coach.webp" alt="A trainer coaching a bartender at the register">
+              <span class="status status--testing">Password Required</span>
+            </div>
+            <div class="card-content">
+              <p class="card-kicker">Food &amp; Beverage</p>
+              <h3 id="bar-hops-title">Bar Hops Bartender Training</h3>
+              <p>Practice responsible service, build signature cocktails and take orders in CenterEdge. Each day includes hands-on practice and an exam.</p>
+              <div class="card-footer"><span>3 days</span><span class="card-action">Open Training <span aria-hidden="true">→</span></span></div>
+            </div>
+          </a>
         </div>
       </section>
 
@@ -507,7 +519,7 @@
           "/cashier/",
           "/court-monitor/",
           "/party-host/",
-          "/krave/",
+          "/krave/", "/bar-hops/",
           "/q1-2027-marketing-kit/"
         ];
 
@@ -536,7 +548,7 @@
           requestedPath.indexOf("/cashier/") === 0 ||
           requestedPath.indexOf("/court-monitor/") === 0 ||
           requestedPath.indexOf("/party-host/") === 0 ||
-          requestedPath.indexOf("/krave/") === 0 ||
+          requestedPath.indexOf("/krave/") === 0 || requestedPath.indexOf("/bar-hops/") === 0 ||
           requestedPath.indexOf("/q1-2027-marketing-kit/") === 0 ||
           requestedPath === portalBasePath
         ) {
@@ -562,7 +574,7 @@
       }
 
       function clearUnlockTime() {
-        try { window.localStorage.removeItem(STORAGE_KEY); window.localStorage.removeItem("launchQ1MarketingUnlockedUntil"); }
+        try { window.localStorage.removeItem(STORAGE_KEY); window.localStorage.removeItem("launchBarHops18"); window.localStorage.removeItem("launchQ1MarketingUnlockedUntil"); }
         catch (error) { }
       }
 

@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Bar Hops • Launch Training</title>
+<style>*{box-sizing:border-box}body{background:#071416;color:#fff;font:16px/1.45 Arial;margin:0;padding:clamp(14px,4vw,50px);display:grid;place-items:center;min-height:100svh}main{width:min(100%,430px);background:#0f2024;border:1px solid #30464c;border-radius:20px;overflow:hidden;box-shadow:0 20px 60px #0007}header{background:linear-gradient(90deg,#051418b8,transparent),url('../assets/coach.webp') center 36%/cover;height:clamp(104px,23vh,186px);padding:18px;border-bottom:4px solid #94de45}img{width:100px;padding:7px;background:white;border-radius:6px}section{padding:clamp(18px,5vw,32px)}small{color:#a4ef62;font-weight:800;letter-spacing:2px}h1{font-size:38px;margin:0 0 14px;font-style:italic;text-transform:uppercase}input,button{display:block;min-height:48px;border-radius:9px;border:1px solid #73898a;width:100%;font:inherit;margin:6px 0 14px;padding:10px}button{background:#a2ec58;color:#091414;font-weight:bold;cursor:pointer}a{color:#d6e7e6}p{color:#ffccab}p:empty{display:none}@media(max-height:480px) and (min-width:600px){main{display:grid;grid-template-columns:36% 64%;width:min(650px,100%)}header{height:100%;background-position:44% center}header img{width:76px}section{padding:14px}h1{font-size:26px;margin-bottom:5px}body{padding:9px}}</style></head>
+<body><main hidden><header><img src="../assets/launch-family-entertainment-logo.png" alt="Launch"></header><section><small>BARTENDER TRAINING</small><h1>Bar Hops</h1><form><label for="access">Module password</label><input id="access" type="password" autocomplete="current-password" required><p role="alert"></p><button>Open training</button></form><a href="../../">← Training portal</a></section></main>
+<script>
+(async()=>{
+ const home=new URL('../../',location.href),storage='launchTrainingUnlockedUntil',slot='launchBarHops18';
+ const form=document.querySelector('form'),box=document.querySelector('main'),field=document.querySelector('input'),error=document.querySelector('p');
+ const read=()=>Number(localStorage.getItem(storage)||0),show=()=>{box.hidden=false;field.focus()};
+ const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)), enc=new TextEncoder();
+ const openCourse=async(raw,until)=>{
+  const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  const decrypt=data=>crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12)},key,data.slice(12));
+  const page=new TextDecoder().decode(await decrypt(bytes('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')));
+  localStorage.setItem(slot,JSON.stringify({value:btoa(String.fromCharCode(...raw)),until}));
+  if(document.readyState==="loading")await new Promise(resolve=>document.addEventListener("DOMContentLoaded",resolve,{once:true}));
+  document.open();
+  window.bhOpenAudio=async path=>{
+   const r=await fetch(path+'.bin');if(!r.ok)throw Error('Audio unavailable');
+   const audio=await decrypt(new Uint8Array(await r.arrayBuffer()));
+   return URL.createObjectURL(new Blob([audio],{type:'audio/mpeg'}));
+  };
+  function lock(){if(!localStorage.getItem(slot)||read()<=Date.now()||until<=Date.now())location.reload()}
+  addEventListener('storage',lock);addEventListener('pageshow',lock);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)lock()});
+  setTimeout(lock,Math.max(10,until-Date.now()+100));
+  document.write(page);document.close()
+ };
+ try{
+  if(!crypto.subtle||location.protocol==='file:'){show();form.querySelector('button').disabled=true;error.textContent='Open this training from the secure Launch portal.';return}
+  if(read()<=Date.now()){localStorage.removeItem(slot);home.searchParams.set('return',location.pathname);location.replace(home);return}
+  form.onsubmit=async e=>{
+   e.preventDefault();const btn=form.querySelector('button');btn.disabled=true;
+   try{
+    const input=await crypto.subtle.importKey('raw',enc.encode(field.value),'PBKDF2',false,['deriveBits']);
+    const raw=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:bytes('69mRBkCqUV6QCv/lxn+6WA=='),iterations:600000},input,256));
+    if(read()<=Date.now()){location.reload();return}
+    await openCourse(raw,Math.min(read(),Date.now()+28800000))
+   }catch{error.textContent='Incorrect password. Please try again.';field.select();btn.disabled=false}
+  };
+  const saved=JSON.parse(localStorage.getItem(slot)||'null');
+  if(saved&&saved.until>Date.now()){try{await openCourse(bytes(saved.value),saved.until);return}catch{localStorage.removeItem(slot)}}
+  show()
+ }catch{show();error.textContent='Allow site storage to access training.'}
+})();
+</script></body></html>
