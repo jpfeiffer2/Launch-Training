@@ -143,4 +143,5 @@ function advance(){
 
 </script><dialog id="documentViewer" class="document-viewer" aria-label="Training document"><div class="viewer-toolbar"><span id="viewerTitle"></span><button type="button" id="viewerClose">Close</button></div><div class="viewer-scroll"><img id="viewerImage" alt=""></div></dialog><script>
 document.querySelectorAll('[data-viewer]').forEach(button=>button.addEventListener('click',()=>{const a=document.getElementById('narration');if(!a.paused)document.getElementById('pauseButton').click();document.getElementById('viewerImage').src=button.dataset.viewer;document.getElementById('viewerImage').alt=button.dataset.title;document.getElementById('viewerTitle').textContent=button.dataset.title+' · Scroll to inspect';document.getElementById('documentViewer').showModal();}));document.getElementById('viewerClose').addEventListener('click',()=>document.getElementById('documentViewer').close());
-</script></body></html>
+</script><script defer src="../../shared/js/mobile-player.js"></script>
+</body></html>
